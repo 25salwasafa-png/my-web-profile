@@ -1,0 +1,249 @@
+/* Reset & Base Styles (Inheritance Source) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #3f1d2b;
+    background-color: #fdf2f8;
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+#main-header {
+    background-color: #9d174d;
+    color: #ffffff;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fce7f3;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* Layout Container */
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Card Component */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #fbcfe8;
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(219, 39, 119, 0.08);
+}
+
+.card h2 {
+    color: #831843;
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #db2777;
+}
+
+/* Profile Section & Normal Photo Size (Box Model Reference) */
+.profile-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.profile-photo {
+    width: 160px;
+    height: 200px;
+    padding: 4px;
+    border: 2px solid #db2777;
+    margin: 10px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.profile-info h1 {
+    font-size: 1.8rem;
+    color: #831843;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    color: #db2777;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.bio-text {
+    color: #5b3746;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+/* Button & Dynamic Message */
+.btn-primary {
+    background-color: #db2777;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #be185d;
+}
+
+.dynamic-message {
+    margin-top: 12px;
+    font-weight: 600;
+    color: #9d174d;
+    font-size: 0.95rem;
+}
+
+/* Education Section */
+.edu-item {
+    margin-bottom: 18px;
+}
+
+.edu-item:last-child {
+    margin-bottom: 0;
+}
+
+.edu-item h3 {
+    font-size: 1.1rem;
+    color: #831843;
+}
+
+.edu-meta {
+    font-size: 0.9rem;
+    color: #9d174d;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+/* Skills Section */
+.skills-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background-color: #fce7f3;
+    color: #831843;
+    border: 1px solid #f9a8d4;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: #db2777;
+    color: #ffffff;
+    border-color: #db2777;
+}
+
+.skills-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.skill-item {
+    background-color: #fdf2f8;
+    border-left: 4px solid #db2777;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #3f1d2b;
+}
+
+/* Contact Section */
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    margin-bottom: 8px;
+}
+
+.contact-list a {
+    color: #db2777;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-list a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+#main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #9d174d;
+    color: #fbcfe8;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 680px) {
+    .profile-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bio-text {
+        text-align: left;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Profesional Salwa Naurah Safa - Mahasiswa Semester 3 D4 Teknologi Rekayasa Perangkat Lunak Politeknik Indonusa Surakarta">
+    <title>Profil Profesional | Salwa Naurah Safa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="nav-brand">Salwa Naurah Safa</div>
+            <ul class="nav-links">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#pendidikan">Pendidikan</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Bagian Profil Utama -->
+        <section id="tentang" class="card profile-section">
+            <div class="profile-wrapper">
+                <img src="foto.salwa.jpeg" alt="Foto Profil Salwa Naurah Safa" class="profile-photo">
+                <div class="profile-info">
+                    <h1>Salwa Naurah Safa</h1>
+                    <p class="subtitle">Mahasiswa Semester 3 – Teknologi Rekayasa Perangkat Lunak (D4) | Politeknik Indonusa Surakarta</p>
+                    <p class="bio-text">
+                        Individu yang berorientasi pada detail dengan latar belakang analisis laboratorium yang kuat, kini berfokus pada pengembangan perangkat lunak, manajemen basis data, dan rekayasa web. Terbiasa menerapkan pendekatan sistematis dan pemecahan masalah terstruktur dalam setiap proyek teknologi informasi.
+                    </p>
+                    <button id="btn-sapa" class="btn-primary">Tampilkan Pesan Sambutan</button>
+                    <p id="pesan-dinamis" class="dynamic-message"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Riwayat Pendidikan -->
+        <section id="pendidikan" class="card">
+            <h2>Riwayat Pendidikan</h2>
+            <article class="edu-item">
+                <h3>Politeknik Indonusa Surakarta</h3>
+                <p class="edu-meta">Sarjana Terapan (D4) Teknologi Rekayasa Perangkat Lunak – Semester 3</p>
+                <p>Mempelajari perancangan sistem perangkat lunak, manajemen basis data, dan pengembangan aplikasi berbasis web.</p>
+            </article>
+            <article class="edu-item">
+                <h3>Sekolah Menengah Kejuruan (SMK) – Kimia Industri</h3>
+                <p class="edu-meta">Lulusan Tahun 2025</p>
+                <p>Membentuk fondasi ketelitian analisis, kedisiplinan prosedur operasional standar (K3), serta kemampuan pemecahan masalah berbasis data empiris.</p>
+            </article>
+        </section>
+
+        <!-- Bagian Kompetensi & Keahlian -->
+        <section id="keahlian" class="card">
+            <h2>Kompetensi & Keahlian</h2>
+            <div class="skills-controls">
+                <button class="filter-btn active" data-category="all">Semua Keahlian</button>
+                <button class="filter-btn" data-category="it">Teknologi Informasi</button>
+                <button class="filter-btn" data-category="analisis">Analisis & Operasional</button>
+            </div>
+            <ul id="skills-list" class="skills-grid">
+                <li class="skill-item" data-category="it">Pemrograman Web (HTML, CSS, JavaScript)</li>
+                <li class="skill-item" data-category="it">Analisis & Desain Perangkat Lunak</li>
+                <li class="skill-item" data-category="it">Manajemen Basis Data (Database)</li>
+                <li class="skill-item" data-category="it">Pemrograman Dasar</li>
+                <li class="skill-item" data-category="it">Microsoft Office</li>
+                <li class="skill-item" data-category="analisis">Problem Solving & Berpikir Analitis</li>
+                <li class="skill-item" data-category="analisis">Analisis & Pengoperasian Instrumen Laboratorium</li>
+                <li class="skill-item" data-category="analisis">Keselamatan dan Kesehatan Kerja (K3)</li>
+            </ul>
+        </section>
+
+        <!-- Bagian Informasi Kontak -->
+        <section id="kontak" class="card">
+            <h2>Informasi Kontak</h2>
+            <ul class="contact-list">
+                <li><strong>Domisili:</strong> Klaten, Jawa Tengah</li>
+                <li><strong>Email:</strong> <a href="mailto:salwasafa317@gmail.com">salwasafa317@gmail.com</a></li>
+                <li><strong>Telepon / WhatsApp:</strong> <a href="https://wa.me/6285524981050" target="_blank" rel="noopener noreferrer">+62 855-2498-1050</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <p>&copy; 2026 Salwa Naurah Safa. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
